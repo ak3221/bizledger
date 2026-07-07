@@ -1,0 +1,33 @@
+# --- Environments ---
+.env
+.venv/
+venv/
+env/
+
+# --- Python cache / build artifacts ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# --- Testing / coverage ---
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Alembic (auto-generated migration cache, not the versions folder) ---
+alembic/versions/__pycache__/
